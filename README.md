@@ -412,13 +412,30 @@ Checked (automated tests plus manual passes in a browser):
 
 ## Deploying to Serverpod Cloud
 
-This step needs your own account, so it was not done here.
+**Live deployment:** https://interviewx.serverpod.space/ (API: https://interviewx.api.serverpod.space/). It runs on a Starter-plan Serverpod Cloud project with a managed PostgreSQL database. The server scales to zero after about five minutes without traffic, so the first request after a quiet spell can take a few seconds.
 
-1. Sign up for the Serverpod Cloud trial from your bootcamp's console link.
-2. Install the Serverpod Cloud CLI and sign in, as described in the bootcamp participant guide.
-3. Create production secrets (database, JWT keys, peppers, and `aiApiKey` if you want AI) in the cloud console; do not reuse the development ones. Set `INTERVIEWX_ADMIN_EMAIL` and any `INTERVIEWX_AI_*` values as environment variables.
-4. Deploy the server, then rebuild the Flutter app pointing at the deployed API URL and redeploy or host the web build.
-5. Test the live URL end to end before submitting: register, run a question-bank interview, view the report, and open Settings.
+How it was deployed (from `interviewx_server`, signed in with `scloud auth login`):
+
+1. `scloud project create interviewx --plan starter --enable-db`, then `scloud project link interviewx` (writes `scloud.yaml` and `.scloudignore`).
+2. Cloud manages the database password, JWT keys, peppers and the email-code service. Check with `scloud password list`.
+3. `scloud variable set SERVERPOD_MAX_REQUEST_SIZE 8388608` so resume and picture uploads (up to 2 MB, base64-encoded) fit.
+4. Build the web app against the live API and copy it into the server folder (the folder is git-ignored, and `.scloudignore` includes it in the upload):
+
+   ```powershell
+   cd interviewx_flutter
+   flutter build web --release --base-href / --dart-define=SERVER_URL=https://interviewx.api.serverpod.space/
+   Copy-Item -Recurse -Force build\web ..\interviewx_server\web\app
+   ```
+
+5. `scloud deploy` (use `--wet-run --show-files` first to preview). Migrations are applied automatically on every deploy.
+
+Optional settings, none of which are configured on the live site yet:
+
+- **Admin:** register an account, then `scloud variable set INTERVIEWX_ADMIN_EMAIL you@example.com` and `scloud deploy --restart`.
+- **AI:** `scloud password set aiApiKey <key>` and `scloud variable set INTERVIEWX_AI_MODEL <model>` (plus `INTERVIEWX_AI_BASE_URL` for a non-OpenAI provider), then `scloud deploy --restart`. Without a key the app says AI is not set up and uses the question bank.
+- **Code execution:** set the `INTERVIEWX_CODE_EXEC_*` variables to a sandbox such as Judge0. Without it the coding editor is practice-only.
+
+The free trial covers the first month of the first Starter project. Add billing details in the console before it ends or the project is suspended.
 
 ---
 
