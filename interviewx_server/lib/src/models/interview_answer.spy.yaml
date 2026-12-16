@@ -1,0 +1,19 @@
+class: InterviewAnswer
+table: interview_answer
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  interview: InterviewSession?, relation(onDelete=Cascade)
+  question: InterviewQuestion?, relation(onDelete=Cascade)
+  text: String
+  inputMode: AnswerInputMode, default=text
+  skipped: bool, default=false
+  timeSpentSeconds: int, default=0
+  submittedAt: DateTime, default=now
+indexes:
+  interview_answer_question_idx:
+    fields: questionId
+    unique: true
+  interview_answer_session_idx:
+    fields: interviewId
+  interview_answer_owner_idx:
+    fields: authUserId

@@ -1,0 +1,10 @@
+### Whether code can really be run on this server, and where it is sent.
+### Never contains keys or limits.
+class: CodingStatus
+fields:
+  ### True when a sandboxed execution provider is configured.
+  executionAvailable: bool
+  providerHost: String?
+  ### Languages the provider can run (empty when execution is not available).
+  languages: List<String>
+  message: String

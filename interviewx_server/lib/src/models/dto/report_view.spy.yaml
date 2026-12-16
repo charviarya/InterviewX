@@ -1,0 +1,10 @@
+### Everything the report screen needs for one finished interview. Built on the
+### server for the owner only.
+class: ReportView
+fields:
+  session: InterviewSession
+  items: List<ReportItem>
+  report: InterviewReport?
+  dimensionAverages: Map<String, double>
+  pendingAnswerIds: List<int>
+  aiAvailable: bool

@@ -1,0 +1,11 @@
+### A stored report as an administrator sees it: who, which interview, score
+### and source. The report text and the answers stay private to the owner.
+class: AdminReportRow
+fields:
+  interviewId: int
+  interviewTitle: String
+  ownerName: String
+  ownerEmail: String
+  overallScore: double
+  source: ContentSource
+  createdAt: DateTime

@@ -1,0 +1,15 @@
+### An uploaded resume. The extracted text never leaves the server.
+class: ResumeRecord
+table: resume_record
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  fileName: String
+  mimeType: String
+  sizeBytes: int
+  contentHash: String
+  storagePath: String?
+  extractedText: String?, scope=serverOnly
+  createdAt: DateTime, default=now
+indexes:
+  resume_record_owner_idx:
+    fields: authUserId

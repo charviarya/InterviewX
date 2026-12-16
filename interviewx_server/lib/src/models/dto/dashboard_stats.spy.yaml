@@ -1,0 +1,9 @@
+### Headline numbers, all computed from the user's own interview records.
+class: DashboardStats
+fields:
+  totalInterviews: int
+  completedInterviews: int
+  averageScore: double?
+  bestScore: double?
+  practiceSeconds: int
+  questionsAnswered: int

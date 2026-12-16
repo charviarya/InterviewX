@@ -1,0 +1,11 @@
+enum: AiTask
+serialized: byName
+values:
+  - questionGeneration
+  - followUp
+  - evaluation
+  - improvedAnswer
+  - resumeAnalysis
+  - jobDescriptionAnalysis
+  - studyPlan
+  - report

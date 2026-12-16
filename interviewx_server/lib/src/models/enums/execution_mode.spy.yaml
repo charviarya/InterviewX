@@ -1,0 +1,5 @@
+enum: ExecutionMode
+serialized: byName
+values:
+  - sandbox
+  - practiceOnly

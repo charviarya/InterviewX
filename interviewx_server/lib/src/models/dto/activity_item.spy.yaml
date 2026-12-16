@@ -1,0 +1,5 @@
+class: ActivityItem
+fields:
+  action: String
+  description: String
+  occurredAt: DateTime

@@ -1,0 +1,8 @@
+enum: ExperienceLevel
+serialized: byName
+values:
+  - student
+  - fresher
+  - years0to2
+  - years2to5
+  - years5plus

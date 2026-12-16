@@ -1,0 +1,5 @@
+### One input/expected-output pair of a coding challenge.
+class: CodingTestCase
+fields:
+  input: String
+  expectedOutput: String

@@ -1,0 +1,8 @@
+### One point on a progress chart (an interview, a week or a month).
+class: ProgressPoint
+fields:
+  label: String
+  periodStart: DateTime
+  averageScore: double?
+  interviewCount: int
+  practiceMinutes: int

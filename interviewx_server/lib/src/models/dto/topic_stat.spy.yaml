@@ -1,0 +1,6 @@
+### Average evaluated score for one topic, with how many answers it rests on.
+class: TopicStat
+fields:
+  topic: String
+  averageScore: double
+  answerCount: int

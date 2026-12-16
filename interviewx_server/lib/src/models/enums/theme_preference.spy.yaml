@@ -1,0 +1,6 @@
+enum: ThemePreference
+serialized: byName
+values:
+  - system
+  - light
+  - dark

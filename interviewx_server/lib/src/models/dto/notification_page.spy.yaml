@@ -1,0 +1,5 @@
+class: NotificationPage
+fields:
+  items: List<AppNotification>
+  total: int
+  unread: int

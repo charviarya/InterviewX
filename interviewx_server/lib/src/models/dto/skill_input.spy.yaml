@@ -1,0 +1,4 @@
+class: SkillInput
+fields:
+  name: String
+  level: Difficulty

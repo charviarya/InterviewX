@@ -1,0 +1,85 @@
+emailIdp:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+admin:
+  - countUsers:
+  - getOverview:
+  - listUsers:
+  - setUserRole:
+  - listReports:
+  - deleteReport:
+ai:
+  - getStatus:
+analytics:
+  - getAnalytics:
+coach:
+  - getPlan:
+  - generateAiPlan:
+  - dismissRecommendation:
+coding:
+  - getStatus:
+  - listChallenges:
+  - getChallenge:
+  - runCode:
+  - submitCode:
+  - getSubmissions:
+dashboard:
+  - getDashboard:
+demo:
+  - isLoaded:
+  - loadDemoData:
+  - removeDemoData:
+history:
+  - listInterviews:
+  - deleteInterview:
+interview:
+  - createInterview:
+  - getInterview:
+  - getActiveInterview:
+  - submitAnswer:
+  - skipQuestion:
+  - saveProgress:
+  - pauseInterview:
+  - resumeInterview:
+  - endInterview:
+notification:
+  - getUnreadCount:
+  - listNotifications:
+  - markRead:
+  - markAllRead:
+  - deleteNotification:
+profile:
+  - getMyProfile:
+  - updateProfile:
+  - setSkills:
+  - updateSettings:
+  - uploadProfilePicture:
+  - removeProfilePicture:
+  - getAccountInfo:
+  - deleteMyAccount:
+questionBank:
+  - searchQuestions:
+  - getQuestion:
+  - toggleBookmark:
+  - adminListQuestions:
+  - adminSaveQuestion:
+  - adminDeleteQuestion:
+report:
+  - getReport:
+  - evaluateAnswer:
+  - generateReport:
+resume:
+  - uploadResume:
+  - listResumes:
+  - getResume:
+  - analyzeResume:
+  - deleteResume:
+  - analyzeJobDescription:

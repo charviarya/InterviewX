@@ -1,0 +1,4 @@
+class: AdminUserPage
+fields:
+  items: List<AdminUserRow>
+  total: int

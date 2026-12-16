@@ -1,0 +1,33 @@
+class: InterviewSession
+table: interview_session
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  resume: ResumeRecord?, relation(optional, onDelete=SetNull)
+  title: String
+  jobRole: String
+  experienceLevel: ExperienceLevel
+  interviewType: InterviewType
+  difficulty: Difficulty
+  durationMinutes: int
+  plannedQuestionCount: int
+  answerMode: AnswerMode
+  subjects: List<String>
+  jobDescription: String?
+  followUpsEnabled: bool, default=true
+  hintsEnabled: bool, default=false
+  timerEnabled: bool, default=true
+  readAloudEnabled: bool, default=false
+  status: SessionStatus, default=inProgress
+  questionSource: ContentSource
+  elapsedSeconds: int, default=0
+  finalScore: double?
+  isDemo: bool, default=false
+  startedAt: DateTime, default=now
+  completedAt: DateTime?
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+indexes:
+  interview_session_owner_status_idx:
+    fields: authUserId, status
+  interview_session_owner_created_idx:
+    fields: authUserId, createdAt

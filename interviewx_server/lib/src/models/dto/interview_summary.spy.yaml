@@ -1,0 +1,10 @@
+class: InterviewSummary
+fields:
+  id: int
+  title: String
+  jobRole: String
+  interviewType: InterviewType
+  startedAt: DateTime
+  durationSeconds: int
+  score: double?
+  status: SessionStatus

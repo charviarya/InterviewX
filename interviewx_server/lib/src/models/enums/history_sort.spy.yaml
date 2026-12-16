@@ -1,0 +1,7 @@
+enum: HistorySort
+serialized: byName
+values:
+  - newest
+  - oldest
+  - highestScore
+  - lowestScore

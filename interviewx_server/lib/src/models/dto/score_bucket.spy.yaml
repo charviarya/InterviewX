@@ -1,0 +1,4 @@
+class: ScoreBucket
+fields:
+  label: String
+  count: int

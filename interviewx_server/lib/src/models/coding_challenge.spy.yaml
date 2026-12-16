@@ -1,0 +1,20 @@
+class: CodingChallenge
+table: coding_challenge
+fields:
+  slug: String
+  title: String
+  statement: String
+  difficulty: Difficulty
+  tags: List<String>
+  starterCode: Map<String, String>
+  sampleTests: List<CodingTestCase>
+  hiddenTests: List<CodingTestCase>?, scope=serverOnly
+  isDemo: bool, default=false
+  isActive: bool, default=true
+  createdAt: DateTime, default=now
+indexes:
+  coding_challenge_slug_idx:
+    fields: slug
+    unique: true
+  coding_challenge_difficulty_idx:
+    fields: difficulty

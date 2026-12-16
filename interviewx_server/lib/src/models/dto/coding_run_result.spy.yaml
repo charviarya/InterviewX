@@ -1,0 +1,17 @@
+### The outcome of running or submitting code.
+class: CodingRunResult
+fields:
+  status: SubmissionStatus
+  mode: ExecutionMode
+  passed: int
+  total: int
+  runtimeMs: int?
+  cases: List<CodingCaseResult>
+  ### Plain-language summary of what happened.
+  message: String
+  ### Compiler messages when the code did not compile.
+  compileOutput: String?
+  ### Host of the execution provider that ran the code (null in practice-only mode).
+  providerHost: String?
+  ### Set when a submission was stored; null for a plain run.
+  submissionId: int?

@@ -1,0 +1,20 @@
+### Everything the user chooses on the Start Interview page. The server
+### validates every field again; the Flutter form is only a convenience.
+class: InterviewConfig
+fields:
+  jobRole: String
+  experienceLevel: ExperienceLevel
+  interviewType: InterviewType
+  difficulty: Difficulty
+  durationMinutes: int
+  questionCount: int
+  answerMode: AnswerMode
+  subjects: List<String>
+  jobDescription: String?
+  useAi: bool, default=true
+  followUpsEnabled: bool
+  hintsEnabled: bool
+  timerEnabled: bool
+  readAloudEnabled: bool
+  ### One of the caller's own resumes, to draw questions from. Optional.
+  resumeId: int?

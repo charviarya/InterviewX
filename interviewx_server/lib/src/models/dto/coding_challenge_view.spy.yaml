@@ -1,0 +1,8 @@
+### A challenge as a signed-in user may see it: no hidden test cases.
+class: CodingChallengeView
+fields:
+  challenge: CodingChallenge
+  ### Sample plus hidden tests, so users know how many a submission runs.
+  testCount: int
+  solved: bool
+  attempts: int

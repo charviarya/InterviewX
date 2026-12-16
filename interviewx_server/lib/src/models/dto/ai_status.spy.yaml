@@ -1,0 +1,8 @@
+### What a signed-in user may know about the AI integration: whether it is
+### switched on and where requests go. Never contains keys or limits.
+class: AiStatus
+fields:
+  configured: bool
+  providerHost: String?
+  model: String?
+  message: String

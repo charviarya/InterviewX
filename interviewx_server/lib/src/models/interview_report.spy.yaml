@@ -1,0 +1,23 @@
+class: InterviewReport
+table: interview_report
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  interview: InterviewSession?, relation(onDelete=Cascade)
+  overallScore: double
+  technicalScore: double?
+  hrScore: double?
+  communicationScore: double?
+  topicScores: Map<String, double>
+  summary: String
+  strengths: List<String>
+  weaknesses: List<String>
+  recommendations: List<String>
+  source: ContentSource
+  model: String?
+  createdAt: DateTime, default=now
+indexes:
+  interview_report_session_idx:
+    fields: interviewId
+    unique: true
+  interview_report_owner_idx:
+    fields: authUserId

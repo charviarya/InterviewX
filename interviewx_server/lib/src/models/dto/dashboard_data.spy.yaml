@@ -1,0 +1,9 @@
+class: DashboardData
+fields:
+  stats: DashboardStats
+  scoreTrend: List<ProgressPoint>
+  weeklyProgress: List<ProgressPoint>
+  monthlyProgress: List<ProgressPoint>
+  recentInterviews: List<InterviewSummary>
+  recommendations: List<LearningRecommendation>
+  recentActivity: List<ActivityItem>

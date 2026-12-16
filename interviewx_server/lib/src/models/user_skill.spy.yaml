@@ -1,0 +1,11 @@
+class: UserSkill
+table: user_skill
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  name: String
+  level: Difficulty, default=beginner
+  createdAt: DateTime, default=now
+indexes:
+  user_skill_owner_name_idx:
+    fields: authUserId, name
+    unique: true

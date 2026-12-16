@@ -1,0 +1,10 @@
+### An interview with its questions and the caller's answers. Built on the
+### server for the owner only. Never contains model answers or hints the
+### user did not enable.
+class: InterviewView
+fields:
+  session: InterviewSession
+  questions: List<InterviewQuestion>
+  answers: List<InterviewAnswer>
+  currentQuestionId: int?
+  notice: String?

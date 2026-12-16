@@ -1,0 +1,21 @@
+### Application profile of a signed-in user (separate from Serverpod's auth profile).
+class: AppUserProfile
+table: app_user_profile
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  fullName: String
+  email: String
+  imageUrl: String?
+  education: String?
+  experienceLevel: ExperienceLevel?
+  targetRole: String?
+  careerInterests: List<String>
+  role: UserRole, default=user
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+indexes:
+  app_user_profile_auth_user_idx:
+    fields: authUserId
+    unique: true
+  app_user_profile_email_idx:
+    fields: email

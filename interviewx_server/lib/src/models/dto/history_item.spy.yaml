@@ -1,0 +1,14 @@
+class: HistoryItem
+fields:
+  id: int
+  title: String
+  jobRole: String
+  interviewType: InterviewType
+  difficulty: Difficulty
+  startedAt: DateTime
+  durationSeconds: int
+  score: double?
+  status: SessionStatus
+  answeredCount: int
+  questionCount: int
+  hasReport: bool

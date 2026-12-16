@@ -1,0 +1,7 @@
+enum: SessionStatus
+serialized: byName
+values:
+  - inProgress
+  - paused
+  - completed
+  - abandoned

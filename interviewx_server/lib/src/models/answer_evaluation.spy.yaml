@@ -1,0 +1,42 @@
+### Rubric evaluation of one answer. Scores are 0-100. technicalAccuracy and
+### problemSolving are null when the question does not call for them (for example
+### an HR question). STAR parts are 0 = missing, 1 = partly, 2 = clearly covered.
+class: AnswerEvaluation
+table: answer_evaluation
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  interview: InterviewSession?, relation(onDelete=Cascade)
+  answer: InterviewAnswer?, relation(onDelete=Cascade)
+  relevance: int
+  technicalAccuracy: int?
+  completeness: int
+  clarity: int
+  communication: int
+  problemSolving: int?
+  overallScore: double
+  scoreRationale: String
+  feedback: String
+  positives: List<String>
+  missingConcepts: List<String>
+  mistakes: List<String>
+  suggestions: List<String>
+  improvedAnswer: String
+  studyTopics: List<String>
+  starSituation: int?
+  starTask: int?
+  starAction: int?
+  starResult: int?
+  starFeedback: String?
+  source: ContentSource
+  model: String?
+  promptTokens: int?
+  completionTokens: int?
+  createdAt: DateTime, default=now
+indexes:
+  answer_evaluation_answer_idx:
+    fields: answerId
+    unique: true
+  answer_evaluation_session_idx:
+    fields: interviewId
+  answer_evaluation_owner_idx:
+    fields: authUserId, createdAt

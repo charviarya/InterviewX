@@ -1,0 +1,20 @@
+class: InterviewQuestion
+table: interview_question
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  interview: InterviewSession?, relation(onDelete=Cascade)
+  orderIndex: int
+  text: String
+  category: QuestionCategory
+  topic: String?
+  hint: String?
+  isFollowUp: bool, default=false
+  parentQuestionId: int?
+  bankQuestionId: int?
+  source: ContentSource
+  createdAt: DateTime, default=now
+indexes:
+  interview_question_session_idx:
+    fields: interviewId, orderIndex
+  interview_question_owner_idx:
+    fields: authUserId

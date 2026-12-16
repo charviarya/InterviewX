@@ -1,0 +1,8 @@
+### Fields a user may change on their own profile. Role and ids are never accepted.
+class: ProfileUpdateRequest
+fields:
+  fullName: String
+  education: String?
+  experienceLevel: ExperienceLevel?
+  targetRole: String?
+  careerInterests: List<String>

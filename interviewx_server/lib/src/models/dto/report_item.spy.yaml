@@ -1,0 +1,11 @@
+### One question in a finished interview with what the owner answered and how
+### it was evaluated. referenceAnswer and explanation come from the question
+### bank and exist only for bank questions; they are sent only after the
+### interview has ended.
+class: ReportItem
+fields:
+  question: InterviewQuestion
+  answer: InterviewAnswer?
+  evaluation: AnswerEvaluation?
+  referenceAnswer: String?
+  explanation: String?

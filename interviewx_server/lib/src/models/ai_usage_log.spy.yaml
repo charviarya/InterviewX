@@ -1,0 +1,15 @@
+class: AiUsageLog
+table: ai_usage_log
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(optional, onDelete=SetNull)
+  task: AiTask
+  model: String
+  promptTokens: int, default=0
+  completionTokens: int, default=0
+  latencyMs: int, default=0
+  success: bool
+  errorCode: String?
+  createdAt: DateTime, default=now
+indexes:
+  ai_usage_log_created_idx:
+    fields: createdAt

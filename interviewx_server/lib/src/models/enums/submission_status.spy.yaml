@@ -1,0 +1,9 @@
+enum: SubmissionStatus
+serialized: byName
+values:
+  - pending
+  - accepted
+  - wrongAnswer
+  - runtimeError
+  - timeLimitExceeded
+  - practiceOnly

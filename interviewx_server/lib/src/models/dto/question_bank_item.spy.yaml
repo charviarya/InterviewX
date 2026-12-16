@@ -1,0 +1,6 @@
+### A bank question and whether the caller bookmarked it. In list results the
+### model answer and explanation are removed; getQuestion returns them.
+class: QuestionBankItem
+fields:
+  question: QuestionBank
+  bookmarked: bool

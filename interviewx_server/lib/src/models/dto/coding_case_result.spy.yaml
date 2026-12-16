@@ -1,0 +1,14 @@
+### Result of one test case. For hidden cases only the verdict and time are
+### filled in, never the input, expected output or program output.
+class: CodingCaseResult
+fields:
+  index: int
+  isHidden: bool
+  passed: bool
+  ### passed, wrongAnswer, runtimeError, timeLimit, memoryLimit, compileError
+  verdict: String
+  input: String?
+  expectedOutput: String?
+  actualOutput: String?
+  error: String?
+  timeMs: int?

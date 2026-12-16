@@ -1,0 +1,5 @@
+class: QuestionBankPage
+fields:
+  items: List<QuestionBankItem>
+  total: int
+  subjects: List<String>

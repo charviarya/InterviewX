@@ -1,0 +1,26 @@
+class: ResumeAnalysis
+table: resume_analysis
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  resume: ResumeRecord?, relation(onDelete=Cascade)
+  targetRole: String?
+  summary: String
+  skills: List<String>
+  education: List<String>
+  projects: List<String>
+  experience: List<String>
+  certifications: List<String>
+  strengths: List<String>
+  improvements: List<String>
+  missingSkills: List<String>
+  recommendedQuestions: List<String>
+  ### 0-100, or null when the role has no skill profile (for example a custom role).
+  roleRelevanceScore: int?
+  source: ContentSource
+  model: String?
+  createdAt: DateTime, default=now
+indexes:
+  resume_analysis_owner_idx:
+    fields: authUserId
+  resume_analysis_resume_idx:
+    fields: resumeId

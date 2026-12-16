@@ -1,0 +1,15 @@
+### Audit trail. Never stores passwords, tokens, API keys or resume text.
+class: ActivityLog
+table: activity_log
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(optional, onDelete=SetNull)
+  action: String
+  entityType: String?
+  entityId: int?
+  details: String?
+  createdAt: DateTime, default=now
+indexes:
+  activity_log_owner_idx:
+    fields: authUserId, createdAt
+  activity_log_action_idx:
+    fields: action

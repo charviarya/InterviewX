@@ -1,0 +1,10 @@
+class: SettingsUpdateRequest
+fields:
+  themeMode: ThemePreference
+  notifyInterviewComplete: bool
+  notifyDailyReminder: bool
+  notifyWeeklySummary: bool
+  notifyRecommendations: bool
+  defaultDurationMinutes: int
+  preferredLanguage: String
+  allowAiProcessing: bool

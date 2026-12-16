@@ -1,0 +1,18 @@
+class: CodingSubmission
+table: coding_submission
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  challenge: CodingChallenge?, relation(onDelete=Cascade)
+  language: String
+  code: String
+  status: SubmissionStatus
+  executionMode: ExecutionMode
+  passedCount: int, default=0
+  totalCount: int, default=0
+  runtimeMs: int?
+  output: String?
+  errorMessage: String?
+  createdAt: DateTime, default=now
+indexes:
+  coding_submission_owner_challenge_idx:
+    fields: authUserId, challengeId

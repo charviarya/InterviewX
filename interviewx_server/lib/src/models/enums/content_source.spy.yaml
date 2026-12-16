@@ -1,0 +1,7 @@
+enum: ContentSource
+serialized: byName
+values:
+  - ai
+  - questionBank
+  - demo
+  - computed

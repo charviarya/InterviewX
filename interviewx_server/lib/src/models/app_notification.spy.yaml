@@ -1,0 +1,15 @@
+class: AppNotification
+table: app_notification
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  kind: NotificationKind
+  title: String
+  body: String
+  link: String?
+  isRead: bool, default=false
+  createdAt: DateTime, default=now
+indexes:
+  app_notification_owner_read_idx:
+    fields: authUserId, isRead
+  app_notification_owner_created_idx:
+    fields: authUserId, createdAt

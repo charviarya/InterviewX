@@ -1,0 +1,9 @@
+enum: RecommendationKind
+serialized: byName
+values:
+  - topic
+  - question
+  - skill
+  - resource
+  - dailyGoal
+  - weeklyPlan

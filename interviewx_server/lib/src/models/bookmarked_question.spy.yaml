@@ -1,0 +1,10 @@
+class: BookmarkedQuestion
+table: bookmarked_question
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  question: QuestionBank?, relation(onDelete=Cascade)
+  createdAt: DateTime, default=now
+indexes:
+  bookmarked_question_owner_question_idx:
+    fields: authUserId, questionId
+    unique: true

@@ -1,0 +1,9 @@
+enum: NotificationKind
+serialized: byName
+values:
+  - interviewCompleted
+  - reportReady
+  - dailyReminder
+  - weeklySummary
+  - recommendedChallenge
+  - system

@@ -1,0 +1,9 @@
+### Read-only account/session information for the Security settings page.
+class: AccountInfo
+fields:
+  email: String
+  role: UserRole
+  memberSince: DateTime
+  signInMethod: String
+  tokenType: String
+  hasProfilePicture: bool

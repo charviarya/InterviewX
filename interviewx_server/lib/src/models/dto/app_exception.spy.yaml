@@ -1,0 +1,7 @@
+### Structured error returned to clients. `code` is machine readable.
+### Codes: unauthenticated, forbidden, notFound, validation, rateLimited,
+### aiNotConfigured, aiFailure, conflict, internal.
+exception: AppException
+fields:
+  code: String
+  message: String

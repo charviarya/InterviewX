@@ -1,0 +1,10 @@
+### One account as an administrator sees it: profile basics and counts only.
+class: AdminUserRow
+fields:
+  userId: UuidValue
+  fullName: String
+  email: String
+  role: UserRole
+  createdAt: DateTime
+  interviewCount: int
+  lastInterviewAt: DateTime?

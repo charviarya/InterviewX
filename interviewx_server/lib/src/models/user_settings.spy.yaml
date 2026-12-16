@@ -1,0 +1,17 @@
+class: UserSettings
+table: user_settings
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  themeMode: ThemePreference, default=system
+  notifyInterviewComplete: bool, default=true
+  notifyDailyReminder: bool, default=true
+  notifyWeeklySummary: bool, default=true
+  notifyRecommendations: bool, default=true
+  defaultDurationMinutes: int, default=20
+  preferredLanguage: String, default='en'
+  allowAiProcessing: bool, default=true
+  updatedAt: DateTime, default=now
+indexes:
+  user_settings_owner_idx:
+    fields: authUserId
+    unique: true

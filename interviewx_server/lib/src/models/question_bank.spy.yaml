@@ -1,0 +1,21 @@
+class: QuestionBank
+table: question_bank
+fields:
+  category: QuestionCategory
+  subject: String
+  topic: String?
+  difficulty: Difficulty
+  text: String
+  explanation: String?
+  hint: String?
+  sampleAnswer: String?
+  tags: List<String>
+  isDemo: bool, default=false
+  isActive: bool, default=true
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+indexes:
+  question_bank_category_difficulty_idx:
+    fields: category, difficulty
+  question_bank_subject_idx:
+    fields: subject

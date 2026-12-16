@@ -1,0 +1,8 @@
+enum: InterviewType
+serialized: byName
+values:
+  - hr
+  - technical
+  - coding
+  - behavioral
+  - mixed

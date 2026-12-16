@@ -1,0 +1,20 @@
+### What a pasted job description asks for, worked out by rules. Not stored.
+class: JobDescriptionAnalysis
+fields:
+  roleGuess: String?
+  experienceLevelGuess: ExperienceLevel?
+  yearsRequired: int?
+  requiredSkills: List<String>
+  preferredSkills: List<String>
+  responsibilities: List<String>
+  ### Question-bank subjects that match the skills asked for.
+  suggestedSubjects: List<String>
+  suggestedQuestions: List<String>
+  ### Filled when a resume was chosen to compare against.
+  resumeName: String?
+  matchedSkills: List<String>
+  missingSkills: List<String>
+  ### Share of the required skills found on the resume, 0-100.
+  matchScore: int?
+  source: ContentSource
+  notes: List<String>

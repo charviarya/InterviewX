@@ -1,0 +1,4 @@
+class: AdminReportPage
+fields:
+  items: List<AdminReportRow>
+  total: int

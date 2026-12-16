@@ -1,0 +1,8 @@
+enum: QuestionCategory
+serialized: byName
+values:
+  - hr
+  - technical
+  - coding
+  - behavioral
+  - aptitude

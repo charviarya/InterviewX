@@ -1,0 +1,15 @@
+class: LearningRecommendation
+table: learning_recommendation
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  kind: RecommendationKind
+  title: String
+  body: String
+  topic: String?
+  priority: int, default=0
+  source: ContentSource
+  dismissed: bool, default=false
+  createdAt: DateTime, default=now
+indexes:
+  learning_recommendation_owner_idx:
+    fields: authUserId, dismissed

@@ -1,0 +1,30 @@
+### Everything the analytics page shows for one date range. Built from the
+### caller's own interviews and evaluated answers; nothing is invented. A score
+### is null when there is nothing to average.
+class: AnalyticsData
+fields:
+  range: AnalyticsRange
+  interviewsStarted: int
+  interviewsCompleted: int
+  completionRate: double?
+  scoredInterviews: int
+  averageInterviewScore: double?
+  practiceSeconds: int
+  questionsAnswered: int
+  answersEvaluated: int
+  averageAnswerScore: double?
+  technicalScore: double?
+  technicalAnswers: int
+  hrScore: double?
+  hrAnswers: int
+  communicationScore: double?
+  aiScoredAnswers: int
+  calculatedAnswers: int
+  demoAnswers: int, default=0
+  performance: List<ProgressPoint>
+  scoreDistribution: List<ScoreBucket>
+  topics: List<TopicStat>
+  strongestTopics: List<TopicStat>
+  weakestTopics: List<TopicStat>
+  activity: List<ProgressPoint>
+  activityUnit: String

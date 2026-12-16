@@ -1,0 +1,9 @@
+### A resume with its latest analysis. The extracted text stays on the server.
+class: ResumeView
+fields:
+  resume: ResumeRecord
+  analysis: ResumeAnalysis?
+  ### True when AI analysis can be run now (a provider is set up and the user allows it).
+  aiAvailable: bool
+  ### Why AI analysis is not available, when it is not.
+  aiUnavailableReason: String?

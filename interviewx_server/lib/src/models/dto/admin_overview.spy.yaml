@@ -1,0 +1,31 @@
+### Platform-wide figures for administrators. Counts and names of things only:
+### no answers, resume text, tokens or keys.
+class: AdminOverview
+fields:
+  totalUsers: int
+  newUsers7d: int
+  adminCount: int
+  activeUsers7d: int
+  totalInterviews: int
+  completedInterviews: int
+  inProgressInterviews: int
+  reportsCount: int
+  answersEvaluated: int
+  codingSubmissions: int
+  aiRequests30d: int
+  aiFailures30d: int
+  aiPromptTokens30d: int
+  aiCompletionTokens30d: int
+  aiAverageLatencyMs: int?
+  aiRequestsByTask: Map<String, int>
+  activityByAction7d: Map<String, int>
+  databaseOk: bool
+  databaseLatencyMs: int
+  aiConfigured: bool
+  aiProviderHost: String?
+  aiModel: String?
+  codeExecutionConfigured: bool
+  codeExecutionHost: String?
+  questionBankTotal: int
+  questionBankActive: int
+  serverTime: DateTime

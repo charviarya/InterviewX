@@ -1,0 +1,7 @@
+enum: AnalyticsRange
+serialized: byName
+values:
+  - days7
+  - days30
+  - days90
+  - allTime

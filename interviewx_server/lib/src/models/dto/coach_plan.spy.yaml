@@ -1,0 +1,12 @@
+### The AI coach's view of the caller: where they are strong and weak, and
+### recommendations. basedOnAnswers is how many evaluated answers this rests on.
+class: CoachPlan
+fields:
+  basedOnAnswers: int
+  aiAvailable: bool
+  summary: String
+  weakTopics: List<TopicStat>
+  strongTopics: List<TopicStat>
+  dimensionAverages: Map<String, double>
+  recommendations: List<LearningRecommendation>
+  practiceQuestions: List<QuestionBankItem>

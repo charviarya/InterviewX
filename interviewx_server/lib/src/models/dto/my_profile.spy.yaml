@@ -1,0 +1,6 @@
+### Everything the app needs about the signed-in user in one call.
+class: MyProfile
+fields:
+  profile: AppUserProfile
+  settings: UserSettings
+  skills: List<UserSkill>

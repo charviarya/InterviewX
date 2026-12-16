@@ -1,0 +1,5 @@
+enum: AnswerInputMode
+serialized: byName
+values:
+  - text
+  - voice

@@ -1,0 +1,6 @@
+enum: Difficulty
+serialized: byName
+values:
+  - beginner
+  - intermediate
+  - advanced
